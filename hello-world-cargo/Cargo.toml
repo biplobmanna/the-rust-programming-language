@@ -1,0 +1,8 @@
+[package]
+name = "hello-world-cargo"
+version = "0.1.1"
+# as of now, there are 4 editions: 2015, 2018, 2021, 2024
+# since rust follows a 3-year release cycle, the next edition will be 2027
+edition = "2024"
+
+[dependencies]
